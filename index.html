@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ReservEI, projeto de portfólio de um sistema de reservas para restaurantes. Experimente uma reserva e veja o atendimento da equipe."><title>ReservEI — Demonstração de portfólio</title><link rel="stylesheet" href="./portfolio.css?v=2"><script src="./portfolio.js" defer></script></head>
+<body>
+<header class="top"><div class="wrap top-content"><a class="brand" href="./">Reserv<span>EI</span></a><nav aria-label="Navegação"><a href="#demo">Testar reserva</a><a href="#video">Ver vídeo</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="eyebrow">Projeto de portfólio</p><h1>Reservas do salão, da escolha da mesa à saída.</h1><p>Experimente como o cliente reserva pelo celular e como a equipe acompanha a chegada, a ocupação e a liberação da mesa.</p><a class="primary" href="#demo">Testar a demonstração</a></div><div class="hero-aside"><strong>Bella Vista</strong><p>Restaurante fictício</p><p>As ações desta demonstração valem só nesta página.</p></div></section>
+<section id="demo" class="demo" aria-labelledby="demo-title"><div class="section-title"><div><p class="eyebrow">Bella Vista</p><h2 id="demo-title">Experimente a reserva</h2></div><button id="reset" type="button" class="secondary">Reiniciar teste</button></div>
+<div class="switch" role="group" aria-label="Visualização"><button data-view="client" aria-pressed="true">Cliente</button><button data-view="team" aria-pressed="false">Equipe</button></div>
+<p id="status" class="notice" role="status"></p><div id="demo-content"></div>
+</section>
+<section id="video" class="video" aria-labelledby="video-title"><div class="section-title"><div><p class="eyebrow">Apresentação guiada</p><h2 id="video-title">Do pedido à liberação da mesa</h2></div><a class="secondary" href="./reservei-apresentacao.mp4" download>Baixar vídeo</a></div>
+<video controls playsinline preload="metadata" poster="./reservei-capa.jpg"><source src="./reservei-apresentacao.mp4" type="video/mp4">Seu navegador pode abrir o vídeo pelo link de download.</video>
+</section>
+</main><footer class="wrap">ReservEI · Demonstração com dados fictícios</footer>
+</body></html>
